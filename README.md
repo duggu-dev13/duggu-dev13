@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Vaibhav Sonawane
 
-### 🚀 Full Stack Developer • AI/ML Learner • Software Engineer
+### AI Engineer • Data Scientist • Software Engineer
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Building+Software+that+Solves+Real+Problems;Full+Stack+Developer;Learning+AI+%26+Machine+Learning;Open+Source+Enthusiast;Always+Learning+Something+New" alt="Typing SVG" />
 
