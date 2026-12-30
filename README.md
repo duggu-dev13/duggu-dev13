@@ -10,7 +10,7 @@
 <a href="https://portfolio-vaibhav72.vercel.app"><img src="https://img.shields.io/badge/Portfolio-22C55E?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="mailto:work.vaibhav1308@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/vaibhav-sonawane-0216631a5"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/></a>
-<a href="https://leetcode.com/binary_vaibs"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="https://leetcode.com/u/Vaibhav-is-a-dev/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 </p>
 
 ![](https://komarev.com/ghpvc/?username=vaibhav7219&label=Profile+Views&color=22C55E&style=for-the-badge)
