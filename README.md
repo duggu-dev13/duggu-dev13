@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Vaibhav Sonawane
 
-### AI Engineer • Data Scientist • Software Engineer
+### AI Engineer • Salesforce Developer • Software Engineer
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Building+Software+that+Solves+Real+Problems;Full+Stack+Developer;Learning+AI+%26+Machine+Learning;Open+Source+Enthusiast;Always+Learning+Something+New" alt="Typing SVG" />
 
@@ -21,11 +21,11 @@
 
 # 💫 About Me
 
-I'm a **Computer Engineering student** from India passionate about building software that creates real impact.
+I'm a **Computer Engineer** from India passionate about building software that creates real impact.
 
-I enjoy working across the entire stack—from designing responsive interfaces to building scalable backend systems—and I'm currently transitioning into **Artificial Intelligence & Machine Learning** through hands-on, project-based learning.
+I enjoy working across the entire stack from designing responsive interfaces to deploying scalable backend systems and I'm currently transitioning into **Artificial Intelligence & Machine Learning** through hands-on, project based learning.
 
-Recently, I completed my internship at **ABB India**, where I developed enterprise automation tools, SAP-integrated dashboards, and workflow solutions used internally by engineering teams.
+Currently I am a salesforce developer at **Drizzle IT Services**. Recently, I completed my internship at **ABB India Ltd**, where I developed enterprise automation tools, SAP-integrated dashboards, and workflow solutions used internally by engineering teams.
 
 I believe in learning by building.
 
@@ -33,16 +33,24 @@ I believe in learning by building.
 
 # 🚀 What I'm Doing
 
-- 🤖 Learning **Artificial Intelligence & Machine Learning**
-- 💻 Building Full Stack Applications
-- 📚 Practicing DSA regularly
-- 🧠 Learning System Design
-- ⚡ Exploring Computer Vision & Deep Learning
-- 🌱 Preparing for Software Engineer / AI Engineer roles
+- Learning **Salesforce Agentforces**
+- Building Salesforce Solutions
+- Practicing DSA regularly
+- Learning System Design and Distributed Systems
+- Exploring Computer Vision & Deep Learning
+- Seeking opportunities in Salesforce Development / Software Engineer / AI Engineer roles
 
 ---
 
 # 💼 Experience
+
+### Salesforce Developer
+**Drizzle IT Services**
+
+- Enterprise CRM applications Development
+- Actively working on Salesforce Platform Projects
+- Deepening knowledge in Salesforce Cloud and Salesforce Env
+- Integration of salesforce with AWS, Docker, Git CICD
 
 ### Software Development Intern
 **ABB India Ltd.**
@@ -131,12 +139,12 @@ Internal dashboards, SAP integrations, workflow automation and reporting tools.
 
 # 🏆 Achievements
 
-- 🏢 Software Development Intern @ ABB India
+- 🏢 Salesforce Developer at @Drizzle IT Services
 - 🏅 Microsoft Learn — 3 Trophies & 16 Badges
 - 📜 NPTEL Certified (DBMS)
-- 📄 Published Research Paper
-- 🌐 Multiple Full Stack Projects
-- 🎓 Computer Engineering Student
+- 📄 Published 3 Research Paper
+- 🌐 Multiple Distributed System Projects
+- 🎓 Computer Engineer
 
 ---
 
@@ -162,14 +170,12 @@ Kubernetes ███░░░░░░░░░░
 
 ---
 
-# 🎯 2026 Goals
+# 🎯 2027 Goals
 
 - ✅ Become an AI Engineer
-- ✅ Build 15+ AI Projects
+- ✅ Build multiple AI Projects
 - ✅ Master Machine Learning
-- ✅ Learn Deep Learning
 - ✅ Contribute to Open Source
-- ✅ Crack a Product-Based Company
 
 ---
 
